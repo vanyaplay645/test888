@@ -1,3 +1,5 @@
 def greet(name): 
     return f"Привет, {name}!"
-# Привет 1
+
+def goodbye(name):
+    return f"Пока, {name}!"
